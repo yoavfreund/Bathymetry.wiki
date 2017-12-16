@@ -10,9 +10,6 @@ cd cm_data/CM_data_git/new
 \d 
 
 You can run TABLE pings to see the data, or use ./look.sh to view some statistics about it.
-Besides, you can always restart the whole process if somehow the database is broken:
-
-./recover
 
 Note that the source data we are using for the database are stored in /tmp/data folder. Currently only a small portion of data is loaded in the table, as we are still in the experimenting phase so there is no need to get access to the whole dataset. However, if we are successful in running the data editing process, we might be able to build the complete database.
 
