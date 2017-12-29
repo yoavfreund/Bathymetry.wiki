@@ -34,6 +34,8 @@ gmt minmax test.xyz
 
 // gmt is the Generic Mapping Tools for manipulating geographic and Cartesian data sets (including filtering, trend fitting, gridding, projecting, etc.)
 
+http://gmt.soest.hawaii.edu/doc/latest/grdcut.html
+
 gmt grdcut topo30.grd -R34/61/12/28 -Gtest.grd=ef
 // This is the line where we cut the topo30.grd into a new grid map called Gtest.grd, at locations 34E - 61E, 12N - 28N.
 
