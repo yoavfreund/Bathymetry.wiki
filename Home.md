@@ -1,9 +1,10 @@
 Welcome to the Bathymetry wiki! 
 
 Here is a work documentation to keep track of our progress:
-1. To get access to the database: (currently only contain a sample of 100 files)
 
-ssh -l class ers.ucsd.edu
+1. Construction of Database (Organize the Data by Geological Information)
+
+ssh -l class ers.ucsd.edu,
 cd cm_data/CM_data_git/new, 
 ./login,
 \c sample,
@@ -13,7 +14,7 @@ You can run TABLE pings to see the data, or use ./look.sh to view some statistic
 
 Note that the source data we are using for the database are stored in /tmp/data folder. Currently only a small portion of data is loaded in the table, as we are still in the experimenting phase so there is no need to get access to the whole dataset. However, if we are successful in running the data editing process, we might be able to build the complete database.
 
-2. Fledermaus software (Visualization Software for human editing data on the map)
+2. Fledermaus Software (Visualization Software for Human Editing data on the map)
 
 Here are some reference that we found might help the understanding of this software.
 
@@ -26,13 +27,9 @@ https://confluence.qps.nl/display/FM770/Creating+ArcGIS+Workspaces
 
 To load a cm_file directly in Fledermaus for visual display and edit, we can simply run the following commands:
 
-awk '{print($2,$3,$4)}' < 19170010.cm > test.xyz
+awk '{print($2,$3,$4)}' < 19170010.cm > test.xyz// awk command is a powerful command which can manipulate the text files efficiently. Here we output some specific rows (long, lat, depth) into a new file called test.xyz
 
-// awk command is a powerful command which can manipulate the text files efficiently. Here we output some specific rows (long, lat, depth) into a new file called test.xyz
-
-gmt minmax test.xyz
-
-// gmt is the Generic Mapping Tools for manipulating geographic and Cartesian data sets (including filtering, trend fitting, gridding, projecting, etc.)
+gmt minmax test.xyz// gmt is the Generic Mapping Tools for manipulating geographic and Cartesian data sets (including filtering, trend fitting, gridding, projecting, etc.)
 
 http://gmt.soest.hawaii.edu/doc/latest/grdcut.html
 
