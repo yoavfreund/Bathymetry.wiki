@@ -35,6 +35,8 @@ http://gmt.soest.hawaii.edu/doc/latest/grdcut.html
 
 gmt grdcut topo30.grd -R34/61/12/28 -Gtest.grd=ef
 // This is the line where we cut the topo30.grd into a new grid map called Gtest.grd, at locations 34E - 61E, 12N - 28N.
+// or using this
+gmt grdcut topo30.grd -R0/10/0/10 -fg -Gtest.grd=cf 
 
 After doing this, you can display the existing gridded map along with the xyz data collected from cruise at the same time on Fledermaus, and do some comparisons on the measured depth to identify bad points.
 
